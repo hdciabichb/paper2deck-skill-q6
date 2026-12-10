@@ -1,0 +1,52 @@
+{
+  "source_archive": "Q6-4(2).zip",
+  "source_variant": "version C root",
+  "source_sha256": {
+    "README.md": "e187de78f0107b3978f4106f27a386d06144dbb15db077769a4b01521fe4e470",
+    "SKILL.md": "8738a70d60ba1dbcb8e1dec722a157d107b9f84768fda2b61f3ed2afd2a3a89c",
+    "worklog.md": "97e61c41b9792b6bcd3a0c01ee96720c2c1456040eaa3afa8e330a13cc08ac2f",
+    "trace.jsonl": "4891d8af6d453084415537e10e77f27529883966d22a45f80f36bf3a9672f7a2",
+    "scripts/extract_pdf.py": "062959aa3796ab91f5611bd9098d432c7ce7606f931b037ce23ca469d925d553",
+    "scripts/fit_audit.py": "c53236508c27c0e98aff5438f5132c508db168cf04f758d9f242a87cca4ab774",
+    "scripts/gain_evidence.py": "6ca84691609d84ed9ade44a05177f4b7811ecd46aa80d598dda51698389a67da",
+    "scripts/layout_budget.py": "74794ccc86b63f1ca0aa648042208e189a84554706987a99fce38aeddedf545e",
+    "scripts/pptx_build.py": "5b3743029f0f3663700ed014649ea6d47a497b31822e2ab138b6891f04752e96",
+    "scripts/pptx_minimal.py": "3d46d11219a4afe436c5972c893f7f77d9c4697e1f79b1d2f4423cb3df2bf622",
+    "scripts/pptx_verify.py": "8ae2d9a5502838bb61c130092f9f9aace9f5dbaae6953a0ab66891b985097e3c",
+    "scripts/probe_template.py": "5ff0149c7aadfd4d14368045c177c7c420c1b7cafeee7492250785ff973ab54c",
+    "scripts/render_preview.py": "b9d00f228f42f4a009a65e877638dd4869d96f7241ec7cc31d16e980edf98839"
+  },
+  "final_package_sha256": {
+    "CHANGELOG.md": "44d240297db2cae3de2c92f67cecff8b74415ef861873527dcec1432151953df",
+    "GITHUB_URL.txt": "fdadf2d216dd854f46adbcbbf76676d859e3bd2d4bdf51107ceb4fb1fdec38ed",
+    "README.md": "82b2d08e70438d36ad726dd602691d5dbcba8326adf1078a4744a25ebf45d364",
+    "SKILL.md": "34ba6b97f1180e1350bf38c0c1143923ea0cb6f8a019ef419e084dd47e1dfee3",
+    "SOURCE_ATTRIBUTION.md": "4fe2e6b47d7e26ca268bb03d6441f7fa6734b84ffcadbe6c4cd9ab12cbe74938",
+    "SOURCE_MANIFEST.json": null,
+    "SUBMISSION.md": "f47962f315d4b074c9388b673d8ad26e44afbee5c65eb0d048d1e9b65f7e98b9",
+    "examples/minimal_deck.json": "03c2bc2cf3c60db332932fad7bf5d56b2284123552cc82233c85dfccd417e55e",
+    "scripts/assemble_result.py": "a5e2abec58452e7996c187a35f0b3516e5510fce145aab46e85845a21d62077f",
+    "scripts/extract_pdf.py": "6e0511c83ea792dbf1dc536fc9af418f14e0f28938fa7c3f50c4688877d4b3b7",
+    "scripts/fit_audit.py": "3164dbe96e336366a54804bb2b1935f2ca5d19bcdd08bf0980fc06085c9c56e3",
+    "scripts/gain_evidence.py": "12968275d4887af62345944068f6d2948cd7ac81bad9d3c7ed221c74511556e7",
+    "scripts/layout_budget.py": "bc496f6590bd134af40a61258d27abe41e90cd7a8f1865f1de06bae113b6466f",
+    "scripts/pptx_build.py": "7452c5a375d8a42322bd6083943357580329f544c42a5d8ca543a98b906159a0",
+    "scripts/pptx_minimal.py": "8790d0721dbf4d095eb4a5dc158b01eda0b412caedabef764f7df4953431c149",
+    "scripts/pptx_verify.py": "a1ae4dee75c737a7c66e125015024fba6e8d96609873869d1627ce62efc95d14",
+    "scripts/probe_template.py": "cf9de0228a30003e06a42b3d989ac3358b5b1e8f19295848abee10bb114eb16b",
+    "scripts/render_preview.py": "364b4d4d3fd3049a4bf7b5293e2e79f9a233411cd24549e722d0add19594988a",
+    "tests/test_regressions.py": "80f5584a691c88e196a3001ee8363c8dd2fe7bf4b155d74b6f41a94539b8cd8d"
+  },
+  "notes": {
+    "legacy_trace_included": false,
+    "legacy_worklog_included": false,
+    "github_url_txt_included": false,
+    "submission_md_included": true,
+    "source_attribution_preserved": true,
+    "tests_included": true,
+    "revision_note": "final_package_sha256 covers the review-pass-E working copy (self-hash of this manifest is null: it cannot contain its own digest); source_sha256 remains the untouched version-C source.",
+    "scripts_count": 10,
+    "real_paper_validation": "Advanced Science 2026;0:e78123 (27 pp, 2-column) + 16:9 and 4:3 templates"
+  },
+  "revision": "E (review pass 2 — real-paper end-to-end + portable figure paths, 2026-12-10)"
+}
